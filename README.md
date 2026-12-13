@@ -10,6 +10,19 @@ Template for creating books with Quarto.
 4. Edit `index.qmd`
 5. Add chapters
 6. Render with
-
 ```bash
 quarto render
+```
+
+эсвэл зөвхөн хүссэн файл, жишээлбэл index.qmd бол
+
+```bash
+quarto render index.qmd
+quarto publish gh-pages --no-render
+```
+
+эсвэл бүх файлыг нэг дор нийтлэх бол
+
+```bash
+quarto publish gh-pages  /бүтнээрээ/
+```
