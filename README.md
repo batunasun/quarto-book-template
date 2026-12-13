@@ -1,8 +1,8 @@
 # Quarto Book Template
 
-Template for creating books with Quarto.
+Шинэ цахим ном (Quarto HTML Book) үүсгэж, GitHub Pages дээр автоматаар нийтлэх загвар.
 
-## Create a new book
+## Шинэ ном үүсгэх дараалал (5 алхам)
 
 1. Copy this folder
 2. Rename the folder

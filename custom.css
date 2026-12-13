@@ -3,10 +3,11 @@
    Custom CSS
    ========================================= */
 
-/* 1. Номын хавтас */
+/* 1. Номын хавтас  */
 
 .cover-img,
 .quarto-cover-image {
+  float: right;
   max-width: 210px;
   height: auto;
   border-radius: 6px;
